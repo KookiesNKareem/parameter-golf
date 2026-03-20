@@ -1,0 +1,8 @@
+{
+  "name": "Kareem Fareed",
+  "github_id": "KookiesNKareem",
+  "val_bpb": null,
+  "summary": "Universal Transformer with weight-shared recurrence: 3 unique blocks x 4 repeats = 12 virtual layers at dim=768, with per-layer control params, entropy regularization, sliding window eval, and TTT LoRA. Local M4 smoke test only; awaiting H100 compute for proper evaluation.",
+  "date": "2026-03-20",
+  "track": "non_record_16mb"
+}
